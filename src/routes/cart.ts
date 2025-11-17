@@ -75,7 +75,7 @@ router.get("", authMiddleware, async (req: any, res) => {
         if (!cart) return res.status(200).json({ items: [] });
         res.status(200).json(cart);
     } catch(err){
-        res.status(500).json({ message:err});
+        res.status(500).json({message:err});
     }
 });
 
